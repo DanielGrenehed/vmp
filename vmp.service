@@ -1,0 +1,11 @@
+[Unit]
+Description=Auto webcam background player
+After=graphical.target
+
+[Service]
+ExecStart=/usr/local/bin/vmp.sh
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=graphical.target
